@@ -6,8 +6,8 @@
    Coding Challenge 4
 
    Debug
-   Author: 
-   Date:   
+   Author: Jackson Baker
+   Date:   12/2/2026
 
 
 */
