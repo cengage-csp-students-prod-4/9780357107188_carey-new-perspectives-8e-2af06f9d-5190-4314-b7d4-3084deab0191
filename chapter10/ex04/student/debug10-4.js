@@ -12,16 +12,16 @@
 
 */
 
-var thisDay = new date();
+var thisDay = new Date();
 var thisYear = thisDay.getFullYear();
-var monthName = {"January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"};
+var monthName = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 var htmlCode = "<h2>" + thisYear + "</h2>";
 
-for (var i = 0, i < 12, i+) {
-   WriteMonthTable(i);
+for (var i = 0; i < 12; i++) {
+   writeMonthTable(i);
 }
 
-document.getElementById("calendar").innerhtml = htmlCode;
+document.getElementById("calendar").innerHTML = htmlCode;
 
 
 
@@ -60,19 +60,19 @@ function writeMonthTable(monthNum) {
       calendarDay.setDate(dayCount);
       
       /* Start the table row on the first day of the week */
-      if (calendarDay.getDay() = 0) {
+      if (calendarDay.getDay() === 0) {
          htmlCode += "<tr>";
       }
       
       /* Test whether the calendar date is equal to the current date */
-      if ((dayCount = thisDay.getDate()) & (monthNum = thisDay.getMonth())) {
+      if ((dayCount === thisDay.getDate()) && (monthNum === thisDay.getMonth())) {
          htmlCode += "<td id='today'>" + dayCount + "</td>";
       } else {
          htmlCode += "<td>" + dayCount + "</td>";        
       }
       
       /* End the table row on the last day of the week */
-      if (calendarDay.getDay() = 6) {
+      if (calendarDay.getDay() === 6) {
          htmlCode += "</tr>";
       }
    }
